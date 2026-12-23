@@ -110,7 +110,7 @@ cd paper && pdflatex main && bibtex main && pdflatex main && pdflatex main
 ## Prior work in this series
 
 1. **AI Text Slop: Quantitative Analysis of 16 Structural Patterns in LLM-Generated Japanese Text** — DOI: [10.5281/zenodo.19173035](https://doi.org/10.5281/zenodo.19173035) ([repo](https://github.com/kenimo49/ai-text-slop))
-2. **Excess Vocabulary in Japanese AI-Generated Text: A Cross-Model Quantitative Analysis** — DOI: [10.5281/zenodo.19233934](https://doi.org/10.5281/zenodo.19233934) ([repo](https://github.com/kenimo49/excess-vocabulary-ja)) — the corpus source; its token-based statistics are corrected by this study
+2. **Excess Vocabulary in Japanese AI-Generated Text: A Cross-Model Quantitative Analysis** — DOI: [10.5281/zenodo.19233933](https://doi.org/10.5281/zenodo.19233933) ([repo](https://github.com/kenimo49/excess-vocabulary-ja)) — the corpus source; its token-based statistics are corrected by this study
 
 ## Title
 
