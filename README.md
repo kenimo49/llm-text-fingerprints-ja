@@ -2,7 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21413035.svg)](https://doi.org/10.5281/zenodo.21413035)
 
-A cross-model, two-layer analysis of what makes Japanese AI-generated text machine-like: word choice (lexical fingerprints) vs. rhythm (sentence-length variation, burstiness, paragraph structure). 7 LLMs × 350 generated documents vs. 700 human technical-blog articles.
+> **Correction (2026-12-23):** the human corpus is 2020–2023, not "pre-LLM 2020–2022" — 472 of 700 articles were published after ChatGPT's release. Using only the 228 earlier articles widens the AI–human differences (lexical AUC 1.000, rhythm 0.923), so the conclusions hold. "GPT-OSS 20B (Swallow)" is `gpt-oss:20b`. Details: [excess-vocabulary-ja CORRECTION.md](https://github.com/kenimo49/excess-vocabulary-ja/blob/main/CORRECTION.md).
+
+A cross-model, two-layer analysis of what makes Japanese AI-generated text machine-like: word choice (lexical fingerprints) vs. rhythm (sentence-length variation, burstiness, paragraph structure). 7 LLMs × 350 generated documents vs. 700 human technical-blog articles (2020–2023).
 
 Paper: [`paper/main.tex`](paper/main.tex) (English, compiled PDF included) — published on Zenodo: [10.5281/zenodo.21413035](https://doi.org/10.5281/zenodo.21413035).
 
